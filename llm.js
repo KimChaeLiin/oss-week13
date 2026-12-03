@@ -46,6 +46,7 @@ export async function chat(history) {
     body: JSON.stringify({
       model: process.env.LLM_MODEL,
       messages: [{role: "system", content: SYSTEM}, ...history],
+      reasoning_effort: "low",
     }),
   });
 
